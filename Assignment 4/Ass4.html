@@ -1,0 +1,124 @@
+<html>
+<head>
+  <title>College Library Membership Form</title>
+  <style>
+    body { background-image: url("GYM.jpg"); font-family: Arial, sans-serif; }
+    table { border: 2px solid #caa; background: #fff; opacity: 0.8;}
+    .headrow { background: #ffe6ea; }
+    .note { color: #666; font-size: 12px; }
+  </style>
+</head>
+<body>
+
+<center>
+    <marquee scrollamount="4" behavior="alternate" style="width: 700px; color:#c05555; font-family: Arial;">
+        Welcome to the College Library Membership!
+    </marquee>
+
+    <table width="700" cellpadding="8" cellspacing="0">
+        <tr class="headrow">
+            <td colspan="2" align="center">
+                <h1>College Library Membership Form</h1>
+                <hr color="#d9a3a3" size="1" width="60%">
+            </td>
+        </tr>
+
+        <tr>
+            <td width="230">Roll no :</td>
+            <td><input type="text" size="50" placeholder="e.g. 2305105"></td>
+        </tr>
+
+        <tr>
+            <td>Student name :</td>
+            <td>
+                <input type="text" size="21" placeholder="First name">
+                -
+                <input type="text" size="21" placeholder="Last name">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Father name :</td>
+            <td><input type="text" size="50" placeholder="Enter father's name"></td>
+        </tr>
+
+        <tr>
+            <td>Date of birth :</td>
+            <td>
+                <input type="text" size="3" placeholder="DD">
+                <input type="text" size="3" placeholder="MM">
+                <input type="text" size="8" placeholder="YYYY">
+                <span class="note">(DD-MM-YYYY)</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Mobile No :</td>
+            <td>
+                <input type="text" size="3" value="+91">
+                <input type="text" size="42" placeholder="10-digit number">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Email id :</td>
+            <td><input type="text" size="50" placeholder="name@example.com"></td>
+        </tr>
+
+        <tr>
+            <td>Gender :</td>
+            <td>
+                <label><input type="radio" name="g"> Male</label>
+                <label style="margin-left: 10px;"><input type="radio" name="g"> Female</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Preferred genres:</td>
+            <td>
+                <label><input type="checkbox"> Fiction</label>
+                <label style="margin-left: 10px;"><input type="checkbox"> Non-fiction</label>
+                <label style="margin-left: 10px;"><input type="checkbox"> Science & Tech</label>
+                <label style="margin-left: 10px;"><input type="checkbox"> Comics/Graphic Novels</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Choose a club/activity</td>
+            <td>
+                <select>
+                    <option>----------select from below----------</option>
+                    <option>Book Club</option>
+                    <option>Writing Club</option>
+                    <option>Debate</option>
+                    <option>Research Group</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Student photo:</td>
+            <td><input type="file"></td>
+        </tr>
+
+        <tr>
+            <td>City:</td>
+            <td><input type="text" size="20" placeholder="Your city"></td>
+        </tr>
+
+        <tr>
+            <td>Address:</td>
+            <td><textarea cols="30" rows="4" placeholder="House no, street, area, pin"></textarea></td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="Submit"/>
+                <input type="reset" value="Reset"/>
+            </td>
+        </tr>
+    </table>
+</center>
+
+</body>
+</html>
